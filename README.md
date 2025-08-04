@@ -69,4 +69,82 @@ fraud-detection-ml/
 - AUC-PR (Area Under Precision-Recall Curve)
 - F1-Score
 - Confusion Matrix
-- Model interpretability using SHAP 
+- Model interpretability using SHAP
+
+## Quick Start
+
+### Running the Complete Pipeline
+
+1. **Task 1 - Data Analysis and Preprocessing:**
+   ```bash
+   python task1_data_analysis_preprocessing.py
+   ```
+
+2. **Task 2 - Model Building and Training:**
+   ```bash
+   python task2_model_building_training.py
+   ```
+
+3. **Task 3 - Model Explainability:**
+   ```bash
+   python task3_model_explainability.py
+   ```
+
+### Using Jupyter Notebooks
+
+For interactive analysis, use the Jupyter notebooks in the `notebooks/` directory:
+- `Task1_Data_Analysis_Preprocessing.ipynb`
+
+## Project Features
+
+### Data Processing
+- Comprehensive data cleaning and preprocessing
+- Feature engineering with time-based and transaction features
+- Geolocation analysis using IP address mapping
+- Class imbalance handling with SMOTE
+
+### Model Development
+- Logistic Regression baseline model
+- Random Forest ensemble model
+- SMOTE oversampling for balanced training
+- Comprehensive evaluation metrics
+
+### Model Explainability
+- SHAP-based model interpretation
+- Multiple visualization types (Summary, Force, Waterfall plots)
+- Feature importance analysis
+- Fraud driver identification
+
+## Output Files
+
+### Generated Reports
+- Model comparison visualizations
+- Feature importance plots
+- SHAP analysis reports
+- Comprehensive explainability summaries
+
+### Saved Models
+- Trained models saved in `models/` directory
+- Preprocessing pipelines
+- Configuration files
+
+## Technical Stack
+
+- **Python**: Core programming language
+- **Pandas & NumPy**: Data manipulation and analysis
+- **Scikit-learn**: Machine learning algorithms
+- **SHAP**: Model explainability
+- **Matplotlib & Seaborn**: Data visualization
+- **Imbalanced-learn**: Class imbalance handling
+
+## Contributing
+
+This project follows standard Python development practices:
+- Modular code structure
+- Comprehensive documentation
+- Configuration management
+- Reproducible results
+
+## License
+
+This project is developed for educational and research purposes in fraud detection. 
