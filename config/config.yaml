@@ -1,0 +1,90 @@
+# Fraud Detection Project Configuration
+
+# Data Paths
+data:
+  raw_data_path: "data/raw/"
+  processed_data_path: "data/processed/"
+  
+  # Dataset filenames
+  fraud_data_file: "Fraud_Data.csv"
+  ip_country_file: "IpAddress_to_Country.csv"
+  creditcard_file: "creditcard.csv"
+
+# Model Parameters
+models:
+  # Random Forest parameters
+  random_forest:
+    n_estimators: 100
+    max_depth: 10
+    min_samples_split: 2
+    min_samples_leaf: 1
+    random_state: 42
+    
+  # XGBoost parameters
+  xgboost:
+    n_estimators: 100
+    max_depth: 6
+    learning_rate: 0.1
+    subsample: 0.8
+    colsample_bytree: 0.8
+    random_state: 42
+    
+  # Logistic Regression parameters
+  logistic_regression:
+    C: 1.0
+    max_iter: 1000
+    random_state: 42
+
+# Training Parameters
+training:
+  test_size: 0.2
+  random_state: 42
+  cv_folds: 5
+  
+# Feature Engineering
+features:
+  # Time-based features
+  time_features:
+    - "hour_of_day"
+    - "day_of_week"
+    - "time_since_signup"
+    
+  # Transaction features
+  transaction_features:
+    - "transaction_frequency"
+    - "transaction_velocity"
+    
+  # Categorical features to encode
+  categorical_features:
+    - "source"
+    - "browser"
+    - "sex"
+    - "country"
+
+# Sampling Parameters (for handling class imbalance)
+sampling:
+  method: "smote"  # Options: "smote", "random_undersampling", "random_oversampling"
+  random_state: 42
+
+# Evaluation Metrics
+evaluation:
+  metrics:
+    - "accuracy"
+    - "precision"
+    - "recall"
+    - "f1"
+    - "auc_roc"
+    - "auc_pr"
+    
+# Visualization Settings
+visualization:
+  style: "seaborn-v0_8"
+  figsize: [12, 8]
+  dpi: 300
+  
+# Output Settings
+output:
+  models_path: "models/"
+  reports_path: "reports/"
+  save_models: true
+  save_reports: true 

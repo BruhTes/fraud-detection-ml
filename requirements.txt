@@ -1,0 +1,38 @@
+# Core Data Science Libraries
+pandas
+numpy
+scipy
+
+# Machine Learning Libraries
+scikit-learn
+xgboost
+lightgbm
+
+# Visualization Libraries
+matplotlib
+seaborn
+plotly
+
+# Jupyter and Interactive Development
+jupyter
+ipykernel
+notebook
+
+# Model Explainability
+shap
+
+# Data Processing and Utilities
+python-dateutil
+pytz
+
+# Configuration and Logging
+pyyaml
+python-dotenv
+
+# Optional: For advanced visualizations
+bokeh
+
+# Development and Testing
+pytest
+black
+flake8 
